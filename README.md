@@ -34,4 +34,6 @@
 
 Kubernetes 배포는 `scripts/deploy-k8s.sh`가 Node 이미지를 만들고 노드의 containerd에 적재한 뒤 `k8s/samsam.yaml`을 적용합니다. 내부 서비스 포트는 `31083`이고, 서버 Nginx가 `infra/nginx/samsam-location.conf`로 공개 경로 `/samsam/`과 WebSocket 업그레이드를 이 포트에 연결합니다. 방 상태는 메모리에 있으므로 Deployment replica는 1개로 유지합니다.
 
+서버 상태 확인과 장애 복구는 `sudo bash scripts/server-ops.sh status` 및 `sudo bash scripts/server-ops.sh recover`를 사용합니다. 복구 명령은 Nginx, 카프카챗 Docker Compose, 블로그 서비스, 삼삼오오 Kubernetes Deployment를 확인하고 멈춘 구성만 다시 올린 뒤 각 공개 경로의 HTTP 응답을 검사합니다.
+
 문제 사진은 빌드 전에 Wikimedia Commons에서 내려받아 `dist/assets/images/`에 저장하고 WebP로 최적화합니다. 게임 중에는 외부 사진 서버에 접속하지 않으며, 사진별 출처·저작자·라이선스는 게임의 `사진 출처 보기`에서 확인할 수 있습니다.
