@@ -6354,7 +6354,9 @@
       "category": "object",
       "difficulty": "hard",
       "answer": "숟가락",
-      "accepted": [],
+      "accepted": [
+        "스푼"
+      ],
       "image": "./assets/images/object/object-v3-001.webp",
       "page": "숟가락",
       "fileTitle": "파일:Soup_Spoon.jpg",
@@ -6908,7 +6910,9 @@
       "category": "object",
       "difficulty": "hard",
       "answer": "소파",
-      "accepted": [],
+      "accepted": [
+        "쇼파"
+      ],
       "image": "./assets/images/object/object-v3-041.webp",
       "page": "소파",
       "fileTitle": "파일:A_brown_sofa_(2005-03-03).jpg",
@@ -7128,7 +7132,9 @@
       "category": "object",
       "difficulty": "hard",
       "answer": "카펫",
-      "accepted": [],
+      "accepted": [
+        "카페트"
+      ],
       "image": "./assets/images/object/object-v3-058.webp",
       "page": "카펫",
       "fileTitle": "파일:EPP_Summit,_28_June_2012_(7460054580).jpg",
@@ -7416,7 +7422,9 @@
       "category": "object",
       "difficulty": "hard",
       "answer": "알람시계",
-      "accepted": [],
+      "accepted": [
+        "자명종"
+      ],
       "image": "./assets/images/object/object-v3-081.webp",
       "page": "알람시계",
       "fileTitle": "파일:Digital-clock-radio-basic_hf.jpg",
@@ -7576,7 +7584,10 @@
       "category": "object",
       "difficulty": "hard",
       "answer": "수건",
-      "accepted": [],
+      "accepted": [
+        "타월",
+        "타올"
+      ],
       "image": "./assets/images/object/object-v3-091.webp",
       "page": "수건",
       "fileTitle": "파일:Towels_on_a_shelf_01.jpg",
@@ -8006,7 +8017,9 @@
       "answer": "텔레비전",
       "accepted": [
         "TV",
-        "티비"
+        "티비",
+        "텔레비젼",
+        "티브이"
       ],
       "image": "./assets/images/object/object-v3-124.webp",
       "page": "텔레비전",
@@ -8452,7 +8465,10 @@
       "category": "object",
       "difficulty": "hard",
       "answer": "커터칼",
-      "accepted": [],
+      "accepted": [
+        "커터",
+        "커터 나이프"
+      ],
       "image": "./assets/images/object/object-v3-154.webp",
       "page": "커터칼",
       "fileTitle": "파일:Box-cutter.jpg",
@@ -9194,7 +9210,9 @@
       "category": "object",
       "difficulty": "hard",
       "answer": "목도리",
-      "accepted": [],
+      "accepted": [
+        "머플러"
+      ],
       "image": "./assets/images/object/object-v3-222.webp",
       "page": "목도리",
       "fileTitle": "파일:Cashmere_muffler.jpg",
@@ -9274,7 +9292,9 @@
       "category": "object",
       "difficulty": "hard",
       "answer": "넥타이",
-      "accepted": [],
+      "accepted": [
+        "타이"
+      ],
       "image": "./assets/images/object/object-v3-229.webp",
       "page": "넥타이",
       "fileTitle": "파일:One_For_the_Suits.jpg",
@@ -9295,7 +9315,8 @@
       "difficulty": "hard",
       "answer": "나비넥타이",
       "accepted": [
-        "나비 넥타이"
+        "나비 넥타이",
+        "보타이"
       ],
       "image": "./assets/images/object/object-v3-230.webp",
       "page": "나비 넥타이",
@@ -10073,7 +10094,8 @@
       "difficulty": "hard",
       "answer": "러닝머신",
       "accepted": [
-        "트레드밀"
+        "트레드밀",
+        "런닝머신"
       ],
       "image": "./assets/images/object/object-v3-286.webp",
       "page": "트레드밀",
@@ -10458,7 +10480,9 @@
       "category": "object",
       "difficulty": "hard",
       "answer": "악보대",
-      "accepted": [],
+      "accepted": [
+        "보면대"
+      ],
       "image": "./assets/images/object/object-v3-313.webp",
       "page": "악보대",
       "fileTitle": "파일:Music_stand_table.jpg",
